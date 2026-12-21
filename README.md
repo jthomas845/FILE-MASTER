@@ -2,10 +2,14 @@
 A File Management software for creatives &amp; media designers to organize their 2027 file layout.
 
 ### How To Use:
-- Download the EXE. If you choose to download the full Source Code, please open the 'dist' folder and run the EXE from that folder.
+- [Download the EXE](https://github.com/jthomas845/FILE-MASTER/releases/tag/STABLE).
+
+    - If you choose to download the full Source Code, please open the 'dist' folder and run the EXE from that folder.
 - Run the EXE
-- Enter Your Year, and Top Folder Name.
-- Choose Root Folders, and Subfolders to create for each Month.
+- Enter the UI:![Photo description](./source/img/UI.png)
+- Enter Your Year, and Top Folder Name (**green**).
+- Choose where to create your Folder (**blue**).
+- Choose Root Folders, and Subfolders to create for each Month (**red**).
 - Press "Create Folders" on bottom
 
 ### AI Disclosure

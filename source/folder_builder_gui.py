@@ -79,7 +79,7 @@ class FolderBuilderApp:
         frame.columnconfigure(1, weight=1)
 
         #root = tk.Tk()
-        self.window.iconbitmap(r'C:\Users\hyper\Desktop\Python Workspace\FILE-MASTER (v1)\hammer.ico')
+        self.window.iconbitmap(r'C:\Users\hyper\Desktop\Python Workspace\FILE-MASTER (v1)\source\hammer.ico')
         
         ttk.Label(frame, text="Year").grid(row=0, column=0, sticky="w", pady=4)
         year_entry = ttk.Entry(frame, textvariable=self.year_var, width=10)

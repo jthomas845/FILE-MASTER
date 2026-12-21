@@ -1,5 +1,5 @@
 ('C:\\Users\\hyper\\Desktop\\Python Workspace\\FILE-MASTER '
- '(v1)\\build\\folder_builder_gui\\PYZ-00.pyz',
+ '(v1)\\source\\build\\folder_builder_gui\\PYZ-00.pyz',
  [('__future__', 'C:\\Python313\\Lib\\__future__.py', 'PYMODULE'),
   ('_colorize', 'C:\\Python313\\Lib\\_colorize.py', 'PYMODULE'),
   ('_compat_pickle', 'C:\\Python313\\Lib\\_compat_pickle.py', 'PYMODULE'),
@@ -127,7 +127,8 @@
   ('json.scanner', 'C:\\Python313\\Lib\\json\\scanner.py', 'PYMODULE'),
   ('logging', 'C:\\Python313\\Lib\\logging\\__init__.py', 'PYMODULE'),
   ('logic_ai',
-   'C:\\Users\\hyper\\Desktop\\Python Workspace\\FILE-MASTER (v1)\\logic_ai.py',
+   'C:\\Users\\hyper\\Desktop\\Python Workspace\\FILE-MASTER '
+   '(v1)\\source\\logic_ai.py',
    'PYMODULE'),
   ('lzma', 'C:\\Python313\\Lib\\lzma.py', 'PYMODULE'),
   ('numbers', 'C:\\Python313\\Lib\\numbers.py', 'PYMODULE'),
